@@ -1,0 +1,11 @@
+.idea/
+frontend/test-results/
+test-results/
+tmp/
+.env
+**/__pycache__/
+backend/data/
+frontend/dist/
+frontend/node_modules/
+frontend/tsconfig.tsbuildinfo
+output/
